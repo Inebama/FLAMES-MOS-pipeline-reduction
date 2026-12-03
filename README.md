@@ -273,9 +273,11 @@ important points:
 
 ## Citing / acknowledging
 
-If this software contributes to a publication, please cite the accompanying software note —
-*Baeza, I., "Common tools for using GIRAFFE and UVES data in MOS mode"* — and acknowledge the
-repository. The isochrone module builds on the PARSEC isochrones (Nguyen et al. 2022); the
-synthetic templates bundled with the test data were produced with ATLAS9/AUTOKUR.
+If this software contributes to a publication, please cite
+[Baeza et al. (2026, A&A)](https://www.aanda.org/articles/aa/full_html/2026/11/aa62334-26/aa62334-26.html)
+and acknowledge the repository. The isochrone module builds on the PARSEC isochrones
+(Nguyen et al. 2022). The synthetic templates bundled with the test data were generated using the
+AUTOKUR wrapper for the ATLAS9 model atmosphere code (Castelli & Kurucz 2003; Kurucz 1993)
+together with the SYNTHE spectrum synthesis code (Kurucz 1993).
 
 Questions, bug reports and reasonable requests: <i.baezamardones@uandresbello.edu>.
